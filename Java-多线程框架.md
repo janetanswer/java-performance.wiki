@@ -10,6 +10,9 @@
   
 虽然Executor是个简单的接口，但它却为灵活且强大的异步任务执行框架提供了基础，该框架能支持多种不同类型的任务执行策略。它提供了一种标准的方法将任务的提交过程与执行过程解耦开，并用Runnable来表示任务。java.util.concurrent提供了一种灵活的线程池实现做为Executor框架的一部分。
 
+基于Executor的Web服务器实例：
+![基于Executor的Web服务器](images/6-4-基于线程池的Web服务器.png)
+
 
 
 
