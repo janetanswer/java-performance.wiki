@@ -1,5 +1,7 @@
 # 5.Java线程状态
 
+&nbsp;&nbsp;&nbsp;&nbsp;每个Java应用程序都会使用线程。当JVM启动时，它将为JVM的内部任务（垃圾收集、终结操作等）创建后台线程，并创建一个主线程来运行main。
+
 + 新建（NEW）状态：线程对象被创建后，就进入了新建状态。
 > Thread thread = new Thread()。
 
