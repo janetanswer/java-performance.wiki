@@ -4,3 +4,13 @@ Welcome to the java-performance wiki!
 - ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `#1589F0`
 
 &nbsp;&nbsp;&nbsp;&nbsp; Java性能调优
+
+
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
+
+```json
+   // code for coloring
+```
